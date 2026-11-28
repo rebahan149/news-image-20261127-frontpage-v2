@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Friday Globe — Friday 27 November 2026</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html,body { width:1024px; height:1024px; }
+  body {
+    font-family: Georgia, 'Times New Roman', serif;
+    background:#f7f2e7; color:#191713;
+    padding:10px 16px 4px 16px;
+    overflow:hidden;
+  }
+  /* ---------- masthead ---------- */
+  .mast { border-bottom:4px double #191713; padding-bottom:4px; }
+  .mast .rule-top { border-top:2px solid #191713; height:3px; border-bottom:1px solid #191713; margin-bottom:5px;}
+  .mast h1 {
+    font-family:'Playfair Display', Georgia, serif;
+    font-size:48px; letter-spacing:1px; text-align:center; line-height:0.98;
+    font-weight:900;
+  }
+  .mast h1 .accent { color:#a4161a; }
+  .mast .tag { text-align:center; font-style:italic; font-size:13px; margin-top:2px; color:#3d382e;}
+  .dateline {
+    display:flex; justify-content:space-between; align-items:center;
+    border-top:1.5px solid #191713; border-bottom:1.5px solid #191713;
+    margin-top:6px; padding:2px 2px; font-size:13px; font-weight:bold; letter-spacing:0.4px;
+    text-transform:uppercase;
+  }
+  .dateline .day { color:#a4161a; font-size:15px; }
+  /* ---------- hero row ---------- */
+  .hero-row { display:flex; gap:10px; margin-top:8px; }
+  .hero { width:636px; border:1.5px solid #191713; background:#fffdf6; }
+  .hero .art { display:block; width:100%; height:78px; }
+  .hero .body { padding:5px 10px 6px 10px; }
+  .kicker { font-size:11px; font-weight:bold; letter-spacing:1.6px; text-transform:uppercase; color:#a4161a; }
+  .hero h2 { font-size:22px; line-height:1.08; font-weight:900; margin:2px 0 3px 0; }
+  .hero p { font-size:11.8px; line-height:1.26; color:#2c2820; }
+  .side { width:346px; display:flex; flex-direction:column; gap:4px; }
+  .side .card { border:1.5px solid #191713; background:#fffdf6; padding:5px 8px 6px 8px; flex:1; }
+  .side .card h3 { font-size:14.5px; line-height:1.12; font-weight:900; margin:1px 0 2px 0;}
+  .side .card p { font-size:11px; line-height:1.24; color:#2c2820; }
+  .side .card .art { display:block; width:100%; height:22px; margin-bottom:2px; }
+  .ticker { display:flex; gap:12px; align-items:center; border:1.5px solid #191713; background:#fffdf6; margin-top:5px; padding:2px 10px; }
+  .ticker .bignum { font-size:20px; font-weight:900; color:#a4161a; line-height:1; white-space:nowrap; }
+  .ticker p { font-size:11px; line-height:1.24; color:#2c2820; }
+  /* ---------- map strip ---------- */
+  .mapstrip { margin-top:5px; border:1.5px solid #191713; background:#e9eef2; display:flex; align-items:stretch; }
+  .mapstrip .map { width:560px; height:42px; display:block; }
+  .mapstrip .mapside { flex:1; padding:4px 10px; font-size:11px; line-height:1.28; }
+  .mapstrip .mapside b { font-size:12.5px; text-transform:uppercase; letter-spacing:0.8px; }
+  /* ---------- region grid ---------- */
+  .grid { display:grid; grid-template-columns:repeat(4, 1fr); gap:4px; margin-top:4px; }
+  .region { border:1.5px solid #191713; background:#fffdf6; padding:3px 7px 4px 7px; }
+  .region h4 {
+    font-size:12px; letter-spacing:1.1px; text-transform:uppercase; font-weight:900;
+    border-bottom:2px solid #a4161a; padding-bottom:1px; margin-bottom:1px; color:#191713;
+  }
+  .region h4 span { color:#a4161a; }
+  .story { margin-bottom:2px; }
+  .story:last-child { margin-bottom:1px; }
+  .story .fld { display:inline; margin-right:5px; }
+  .story h5 { display:inline; font-size:11px; line-height:1.12; font-weight:900; }
+  .story p { display:none; }
+  .story.lead p { display:block; font-size:10.2px; line-height:1.2; color:#33302a; margin-top:1px; }
+  .story .fld { font-size:9px; font-weight:bold; letter-spacing:0.8px; text-transform:uppercase; color:#6d675a; }
+  .panel { margin-bottom:3px; }
+  .panel .art { display:block; width:100%; height:29px; border:1px solid #c9c2b2; }
+  .panel .fld { display:inline; margin-right:5px; }
+  .panel h5 { display:inline; font-size:11px; line-height:1.12; font-weight:900; }
+  .panel p { font-size:10.2px; line-height:1.2; color:#33302a; margin-top:1px; }
+  .panel .fld { font-size:9px; font-weight:bold; letter-spacing:0.8px; text-transform:uppercase; color:#6d675a; }
+  /* ---------- footer ---------- */
+  .foot {
+    margin-top:4px; border-top:3px double #191713; padding-top:3px;
+    font-size:10px; line-height:1.3; color:#3d382e; display:flex; justify-content:space-between; gap:14px;
+  }
+  .foot b { color:#191713; }
+</style>
+</head>
+<body>
+<!-- MASTHEAD -->
+<div class="mast">
+  <div class="rule-top"></div>
+  <h1>THE FRIDAY <span class="accent">GLOBE</span></h1>
+  <div class="tag">One day, one page — the whole world, as it happened</div>
+  <div class="dateline">
+    <span>Vol. I · No. 27</span>
+    <span class="day">Friday 27 November 2026</span>
+    <span>40 stories · 11 regions · 20 fields</span>
+  </div>
+</div>
+<!-- HERO ROW -->
+<div class="hero-row">
+  <div class="hero">
+    <svg class="art" viewBox="0 0 636 150" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+      <rect width="636" height="98" fill="#bcd6e8"/>
+      <rect y="98" width="636" height="52" fill="#2e6da4"/>
+      <circle cx="560" cy="26" r="15" fill="#f4c542"/>
+      <path d="M0 98 Q60 92 120 98 T240 98 T360 98 T480 98 T636 98 V150 H0 Z" fill="#35709f" opacity="0.55"/>
+      <!-- jet -->
+      <g fill="#33414e"><path d="M52 34 l34 -6 -10 8 12 2 -16 6 -4 8 -5 -7 -14 3 8 -6 -9 -3 z"/><path d="M120 22 l22 -4 -6 5 8 2 -11 4 -3 5 -3 -4 -9 2 5 -4 -6 -2 z" opacity="0.7"/></g>
+      <!-- ship -->
+      <g>
+        <path d="M238 96 L258 78 H470 L492 96 Z" fill="#5b2333"/>
+        <rect x="286" y="60" width="150" height="18" fill="#7a7f85"/>
+        <rect x="296" y="44" width="34" height="16" fill="#c8552e"/><rect x="334" y="44" width="34" height="16" fill="#2e6da4"/>
+        <rect x="372" y="44" width="34" height="16" fill="#3f7d4e"/><rect x="410" y="44" width="26" height="16" fill="#8a6d2f"/>
+        <rect x="252" y="52" width="26" height="26" fill="#e8e2d2"/><rect x="258" y="58" width="6" height="6" fill="#33414e"/><rect x="268" y="58" width="6" height="6" fill="#33414e"/>
+        <!-- smoke at stern -->
+        <path d="M470 62 q14 -8 10 -20 q16 -4 14 -18 q14 2 12 -12" stroke="#4a4a4a" stroke-width="7" fill="none" opacity="0.75" stroke-linecap="round"/>
+        <path d="M486 44 q10 -6 8 -15" stroke="#6b6b6b" stroke-width="5" fill="none" opacity="0.6" stroke-linecap="round"/>
+        <circle cx="478" cy="70" r="5" fill="#e2571e"/>
+      </g>
+      <!-- coast -->
+      <path d="M0 98 L0 78 Q50 70 84 82 L96 98 Z" fill="#cbb98a"/>
+      <text x="12" y="24" font-family="Georgia" font-size="13" fill="#33414e" font-style="italic">Gulf of Oman</text>
+    </svg>
+    <div class="body">
+      <div class="kicker">Middle East · Conflict</div>
+      <h2>US disables ship that tried to run its Iran blockade</h2>
+      <p>US aircraft struck the stern of the Palau-flagged tanker <b>M/V Pacific Archer</b> in the Gulf of Oman after it sailed from Bandar Abbas, knocking out its propulsion; the crew was unharmed. Tehran vowed to keep the Strait of Hormuz shut, as strikes hit Kuwait and Saudi Arabia's Jazan refinery. <i>— Reuters</i></p>
+    </div>
+  </div>
+  <div class="side">
+    <div class="card">
+      <svg class="art" viewBox="0 0 330 46" xmlns="http://www.w3.org/2000/svg">
+        <rect width="330" height="46" fill="#f3e3bb"/>
+        <g stroke="#b8860b" stroke-width="2.4" fill="none"><path d="M30 42 V14"/><path d="M52 42 V10"/><path d="M74 42 V16"/></g>
+        <g fill="#d9a514"><ellipse cx="30" cy="11" rx="4" ry="7"/><ellipse cx="52" cy="7" rx="4" ry="7"/><ellipse cx="74" cy="13" rx="4" ry="7"/></g>
+        <path d="M120 30 a26 12 0 0 0 52 0 z" fill="#7a4a21"/><rect x="116" y="26" width="60" height="5" fill="#5d3a17"/>
+        <text x="196" y="22" font-family="Georgia" font-size="15" font-weight="bold" fill="#7a4a21">16 HOTSPOTS</text>
+        <text x="196" y="38" font-family="Georgia" font-size="10.5" fill="#7a4a21">Sudan · Somalia · Yemen…</text>
+      </svg>
+      <div class="kicker">Global · Humanitarian</div>
+      <h3>UN warns hunger will worsen across 16 hotspots</h3>
+      <p>FAO &amp; WFP: famine threatens parts of Africa; hotspots up from 13 in June. <i>— Reuters</i></p>
+    </div>
+    <div class="card">
+      <svg class="art" viewBox="0 0 330 46" xmlns="http://www.w3.org/2000/svg">
+        <rect width="330" height="46" fill="#fdecec"/>
+        <g fill="#a4161a"><rect x="16" y="28" width="16" height="12"/><rect x="42" y="22" width="16" height="18"/><rect x="68" y="16" width="16" height="24"/><rect x="94" y="6" width="16" height="34"/></g>
+        <path d="M14 34 L48 26 L76 18 L112 6" stroke="#a4161a" stroke-width="2.4" fill="none"/>
+        <path d="M112 6 l-10 1 M112 6 l-2 9" stroke="#a4161a" stroke-width="2.4"/>
+        <text x="140" y="21" font-family="Georgia" font-size="14" font-weight="bold" fill="#a4161a">CSI 300 +4.2%</text>
+        <text x="140" y="37" font-family="Georgia" font-size="11" fill="#5d1a1a">Shanghai +3.7% · STAR 50 +15%</text>
+      </svg>
+      <div class="kicker">East Asia · Markets</div>
+      <h3>China stocks surge the most in two years</h3>
+      <p>Beijing flags a bigger market role for state-backed investors. <i>— Reuters</i></p>
+    </div>
+  </div>
+</div>
+<div class="ticker">
+  <span class="kicker">Markets · Energy</span>
+  <span class="bignum">Brent $96.19</span>
+  <p>Oil trades near the month's high as attacks on tankers in Hormuz and on Saudi energy sites rattle supply. <i>— Reuters</i></p>
+</div>
+<!-- MAP STRIP -->
+<div class="mapstrip">
+  <svg class="map" viewBox="0 0 560 104" xmlns="http://www.w3.org/2000/svg">
+    <rect width="560" height="104" fill="#dbe7ee"/>
+    <g fill="#b9a877" stroke="#8f825c" stroke-width="0.7">
+      <path d="M28 30 L52 14 L104 12 L138 20 L146 34 L128 44 L132 56 L108 52 L96 64 L74 54 L52 50 L34 44 Z"/>
+      <path d="M112 62 L134 58 L146 72 L140 96 L126 100 L116 84 L110 72 Z"/>
+      <path d="M252 22 L272 12 L302 14 L312 26 L298 36 L276 38 L258 34 Z"/>
+      <path d="M258 44 L282 40 L306 48 L312 68 L298 88 L282 90 L266 72 L256 58 Z"/>
+      <path d="M316 20 L360 10 L440 12 L486 24 L492 40 L452 50 L420 44 L386 52 L348 44 L320 36 Z"/>
+      <path d="M398 56 L420 52 L430 62 L416 68 Z"/><path d="M436 54 L452 56 L450 66 L436 64 Z"/>
+      <path d="M448 74 L492 70 L504 80 L492 94 L458 92 L446 84 Z"/>
+    </g>
+    <g fill="#a4161a">
+      <circle cx="88" cy="34" r="3.2"/><circle cx="126" cy="74" r="3"/>
+      <circle cx="278" cy="24" r="3"/><circle cx="330" cy="40" r="4"/>
+      <circle cx="286" cy="62" r="3.4"/><circle cx="392" cy="46" r="3"/>
+      <circle cx="428" cy="34" r="3.6"/><circle cx="478" cy="82" r="3"/>
+      <circle cx="522" cy="96" r="3"/>
+    </g>
+    <text x="8" y="100" font-family="Georgia" font-size="10" fill="#5a6a75" font-style="italic">Where Friday happened — every pin a story on this page</text>
+  </svg>
+  <div class="mapside">
+    <b>The day at a glance</b><br>
+    War widens around the Gulf as oil jumps; hunger warnings span three continents.
+  </div>
+</div>
+<!-- GRID -->
+<div class="grid">
+  <div class="region">
+    <h4>North <span>America</span></h4>
+    <div class="panel">
+      <svg class="art" viewBox="0 0 226 58" xmlns="http://www.w3.org/2000/svg">
+        <rect width="226" height="58" fill="#5d6d7e"/>
+        <ellipse cx="52" cy="14" rx="38" ry="11" fill="#3c4854"/><ellipse cx="128" cy="10" rx="46" ry="12" fill="#46545f"/><ellipse cx="196" cy="15" rx="34" ry="10" fill="#3c4854"/>
+        <g stroke="#7fb2dd" stroke-width="1.6"><path d="M30 30 l-4 10 M58 30 l-4 10 M92 30 l-4 10 M150 30 l-4 10 M184 30 l-4 10 M210 30 l-4 10"/></g>
+        <path d="M118 26 l-8 14 h7 l-9 14 18 -18 h-8 l7 -10 z" fill="#f4c542"/>
+        <path d="M0 54 Q28 48 56 54 T112 54 T168 54 T226 54 V58 H0 Z" fill="#2e6da4"/>
+      </svg>
+      <div class="fld">Weather</div>
+      <h5>Thanksgiving storm knocks out power on East Coast</h5>
+      <p>Nearly 1m lost power; flights delayed, parade off. <i>Reuters</i></p>
+    </div>
+    <div class="story"><div class="fld">Diplomacy</div><h5>Trump: Putin welcome at Miami G20</h5><p>"I'd like to have him" at December's summit. <i>Reuters/RTÉ</i></p></div>
+    <div class="story"><div class="fld">Business</div><h5>Verizon in ~$6bn Fidium talks</h5><p>Broadband deal could still fail, sources say. <i>Reuters</i></p></div>
+  </div>
+  <div class="region">
+    <h4>Latin <span>America</span></h4>
+    <div class="story lead"><div class="fld">Diplomacy</div><h5>Mexico complains to US over DEA tip line</h5><p>Hotline sought tips on traffickers, allegedly corrupt officials. <i>Reuters</i></p></div>
+    <div class="story"><div class="fld">Politics · Markets</div><h5>Brazil markets rally on new finance chief</h5><p>Real +4.7% as Lula taps Bradesco chairman Trabuco. <i>Reuters</i></p></div>
+    <div class="story"><div class="fld">Sport</div><h5>Palmeiras meet Estudiantes in Libertadores final</h5><p>Level on 25 titles each before Saturday. <i>Reuters</i></p></div>
+  </div>
+  <div class="region">
+    <h4><span>Europe</span></h4>
+    <div class="story lead"><div class="fld">Politics</div><h5>EU summit ends split on budget &amp; Ukraine loan</h5><p>12 hours, no deal on budget or $49bn Kyiv loan. <i>AP</i></p></div>
+    <div class="story"><div class="fld">Economy</div><h5>Germany passes €556bn budget, record borrowing</h5><p>Bundestag votes 317–260; new debt €210bn, 2nd-highest since WWII. <i>Reuters</i></p></div>
+    <div class="story"><div class="fld">Economy</div><h5>S&amp;P turns France outlook negative</h5><p>Budget pressure clouds deficit cuts; A+ affirmed. <i>Reuters</i></p></div>
+    <div class="story"><div class="fld">Migration</div><h5>Eight dead on migrant boat off Canary Islands</h5><p>Boat of ~100 rescued amid arrival surge. <i>Reuters</i></p></div>
+  </div>
+  <div class="region">
+    <h4>Russia &amp; <span>Central Asia</span></h4>
+    <div class="panel">
+      <svg class="art" viewBox="0 0 226 58" xmlns="http://www.w3.org/2000/svg">
+        <rect width="226" height="58" fill="#a8c4d8"/>
+        <rect y="40" width="226" height="18" fill="#2e6da4"/>
+        <g><path d="M30 40 L38 32 H96 L104 40 Z" fill="#5a6672"/><rect x="48" y="24" width="26" height="8" fill="#79858f"/><rect x="56" y="16" width="8" height="8" fill="#79858f"/>
+        <path d="M126 40 L134 33 H178 L186 40 Z" fill="#67727d"/><rect x="142" y="26" width="20" height="7" fill="#79858f"/></g>
+        <path d="M104 48 q40 8 82 -2" stroke="#ffffff" stroke-width="2.4" fill="none" opacity="0.8"/>
+        <path d="M30 48 q30 6 60 0" stroke="#ffffff" stroke-width="2" fill="none" opacity="0.6"/>
+        <path d="M196 12 l10 10 M206 12 l-10 10" stroke="#a4161a" stroke-width="2.4"/>
+      </svg>
+      <div class="fld">Conflict</div>
+      <h5>Russian flotilla to Libya turns around</h5>
+      <p>Retreat after Ukraine's drones sank a corvette. <i>Reuters</i></p>
+    </div>
+    <div class="story"><div class="fld">Energy</div><h5>Novatek to supply LNG to Turkey from January</h5><p>Europe-bound volumes redirected, Novak says. <i>Reuters</i></p></div>
+  </div>
+  <div class="region">
+    <h4>Middle <span>East</span></h4>
+    <div class="panel">
+      <svg class="art" viewBox="0 0 226 58" xmlns="http://www.w3.org/2000/svg">
+        <rect width="226" height="58" fill="#e8d9b0"/>
+        <rect y="46" width="226" height="12" fill="#c9b078"/>
+        <path d="M36 46 L52 18 L68 46 Z" fill="#6b6f75"/><circle cx="52" cy="16" r="7" fill="#454a4f"/>
+        <path d="M52 16 a20 20 0 0 1 18 -12" stroke="#454a4f" stroke-width="2" fill="none"/>
+        <g fill="#33414e"><path d="M150 10 l16 5 -16 5 -4 -5 z"/><circle cx="138" cy="15" r="2.4"/><circle cx="176" cy="15" r="2.4"/></g>
+        <path d="M196 34 l3 8 8 1 -6 5 2 8 -7 -4 -7 4 2 -8 -6 -5 8 -1 z" fill="#e2571e"/>
+      </svg>
+      <div class="fld">Conflict</div>
+      <h5>Drone attack in Kuwait kills two Italian technicians</h5>
+      <p>Air-defence crew hit; UN condemns the strike. <i>Reuters/BBC</i></p>
+    </div>
+    <div class="story"><div class="fld">Conflict</div><h5>Projectile hits Jazan refinery, worker killed</h5><p>Coalition blames Houthis, says 50 targets destroyed. <i>Wire reports</i></p></div>
+    <div class="story"><div class="fld">Conflict</div><h5>Hamas chief's son survives Gaza dawn strike</h5><p>Hayya family survives; several wounded, Hamas says. <i>Reuters</i></p></div>
+    <div class="story"><div class="fld">Politics</div><h5>Trump backs Iraq PM's state-control drive</h5><p>Baghdad seizes crossings, moves on oil smuggling. <i>Reuters</i></p></div>
+  </div>
+  <div class="region">
+    <h4>North <span>Africa</span></h4>
+    <div class="panel">
+      <svg class="art" viewBox="0 0 226 58" xmlns="http://www.w3.org/2000/svg">
+        <rect width="226" height="58" fill="#f2e3c8"/>
+        <rect y="44" width="226" height="14" fill="#b09a72"/>
+        <g><rect x="52" y="26" width="52" height="16" rx="7" fill="#8a4a2b"/><rect x="100" y="30" width="18" height="12" fill="#5d3a17"/><circle cx="66" cy="45" r="6" fill="#33302a"/><circle cx="94" cy="45" r="6" fill="#33302a"/></g>
+        <path d="M70 24 q4 -10 -2 -16 q10 4 12 -6 q8 8 4 22 z" fill="#e2571e"/>
+        <path d="M74 24 q2 -6 -1 -10 q6 3 7 -3 q5 5 2 13 z" fill="#f4c542"/>
+        <path d="M150 40 a14 14 0 0 1 28 0 z" fill="#7a7f85"/><rect x="146" y="40" width="36" height="3" fill="#5a6068"/>
+        <text x="140" y="18" font-family="Georgia" font-size="10" fill="#7a4a21">Cairo, Egypt</text>
+      </svg>
+      <div class="fld">Disaster</div>
+      <h5>Egyptians mourn 31 killed in Cairo tanker blast</h5>
+      <p>Funeral prayers at Al-Azhar as families demand accountability. <i>Reuters/BBC</i></p>
+    </div>
+    <div class="story"><div class="fld">Climate · Science</div><h5>Alexandria &amp; Lagos sinking faster than thought</h5><p>Satellites show ~6mm a year in Alexandria, ~5mm in Lagos. <i>BBC</i></p></div>
+  </div>
+  <div class="region">
+    <h4>Sub-Saharan <span>Africa</span></h4>
+    <div class="panel">
+      <svg class="art" viewBox="0 0 226 58" xmlns="http://www.w3.org/2000/svg">
+        <rect width="226" height="58" fill="#dcefe2"/>
+        <g><rect x="34" y="14" width="16" height="30" rx="3" fill="#7fb2dd" stroke="#2e6da4"/><rect x="38" y="8" width="8" height="7" fill="#2e6da4"/><rect x="37" y="20" width="10" height="12" fill="#eaf4fb"/></g>
+        <g transform="rotate(38 120 28)"><rect x="112" y="10" width="7" height="26" fill="#9aa5ad"/><path d="M115.5 36 l-3.5 10 h7 z" fill="#5a6672"/><rect x="104" y="6" width="23" height="6" rx="2" fill="#a4161a"/></g>
+        <path d="M168 14 h14 v10 h10 v14 h-10 v10 h-14 v-10 h-10 v-14 h10 z" fill="#3f7d4e"/>
+        <text x="30" y="54" font-family="Georgia" font-size="10" fill="#2c5540">224 volunteers · children aged 1+</text>
+      </svg>
+      <div class="fld">Health</div>
+      <h5>Uganda starts Africa's first mRNA Ebola vaccine trial</h5>
+      <p>Moderna jab targets Bundibugyo species. <i>Reuters</i></p>
+    </div>
+    <div class="story"><div class="fld">Politics</div><h5>Johannesburg elects Mashaba mayor</h5><p>ANC-backed deal shuts out the DA. <i>Reuters</i></p></div>
+    <div class="story"><div class="fld">Crime</div><h5>Kenya cult leader guilty over 123 more deaths</h5><p>Mackenzie convicted in Shakahola case. <i>BBC</i></p></div>
+    <div class="story"><div class="fld">Politics</div><h5>Guinea-Bissau junta delays civilian rule to 2028</h5><p>Elections pushed from December 2026. <i>BBC</i></p></div>
+    <div class="story"><div class="fld">Conflict</div><h5>Militants kill 13 soldiers in southwest Niger</h5><p>20 more wounded at National Guard post. <i>Reuters</i></p></div>
+  </div>
+  <div class="region">
+    <h4>South <span>Asia</span></h4>
+    <div class="panel">
+      <svg class="art" viewBox="0 0 226 58" xmlns="http://www.w3.org/2000/svg">
+        <rect width="226" height="58" fill="#e9e4f2"/>
+        <g><rect x="24" y="12" width="34" height="24" fill="#454a4f"/><rect x="27" y="15" width="28" height="15" fill="#7fb2dd"/><rect x="66" y="12" width="34" height="24" fill="#454a4f"/><rect x="69" y="15" width="28" height="15" fill="#7fb2dd"/><rect x="108" y="12" width="34" height="24" fill="#454a4f"/><rect x="111" y="15" width="28" height="15" fill="#e2571e"/></g>
+        <path d="M172 10 l20 6 v12 c0 12 -9 18 -20 22 c-11 -4 -20 -10 -20 -22 v-12 z" fill="#3f7d4e"/>
+        <path d="M163 28 l6 6 12 -13" stroke="#ffffff" stroke-width="3.4" fill="none"/>
+        <text x="24" y="52" font-family="Georgia" font-size="10" fill="#4a4260">164 people freed near Delhi</text>
+      </svg>
+      <div class="fld">Crime</div>
+      <h5>India frees 164 from cyber-fraud racket</h5>
+      <p>92 Indonesians, 72 Malaysians forced to scam. <i>Reuters</i></p>
+    </div>
+    <div class="story"><div class="fld">Trade</div><h5>Fashion brands shift $254m of orders to India</h5><p>Zara &amp; H&amp;M divert Bangladesh orders amid unrest. <i>Reuters</i></p></div>
+    <div class="story"><div class="fld">Diplomacy</div><h5>Pakistan–Turkey–Saudi defence pact meets</h5><p>Islamabad talks condemn Houthi attacks. <i>AP</i></p></div>
+  </div>
+</div>
+<div class="grid">
+  <div class="region">
+    <h4>Southeast <span>Asia</span></h4>
+    <div class="panel">
+      <svg class="art" viewBox="0 0 226 58" xmlns="http://www.w3.org/2000/svg">
+        <rect width="226" height="58" fill="#cfe0d8"/>
+        <path d="M20 46 L20 22 Q60 6 100 22 L100 46 Z" fill="#6d5a3a"/>
+        <path d="M48 46 L48 30 Q60 24 72 30 L72 46 Z" fill="#241c10"/>
+        <path d="M0 46 Q40 40 80 46 T160 46 T226 46 V58 H0 Z" fill="#2e6da4" opacity="0.85"/>
+        <path d="M120 20 l6 10 M150 14 l6 10 M182 20 l6 10" stroke="#c8552e" stroke-width="2.4"/>
+        <text x="118" y="52" font-family="Georgia" font-size="10" fill="#274435">Java, Indonesia</text>
+      </svg>
+      <div class="fld">Disaster</div>
+      <h5>Indonesia ends search at flooded gold mine</h5>
+      <p>13 dead, 14 missing; site too dangerous. <i>AFP</i></p>
+    </div>
+    <div class="story"><div class="fld">Trade</div><h5>Pacific bloc opens talks with Indonesia, Philippines, UAE</h5><p>CPTPP agrees accession negotiations in Hanoi. <i>Reuters</i></p></div>
+    <div class="story"><div class="fld">Business</div><h5>AirAsia delays salaries to month-end</h5><p>Cash-saving move as Philippine unit cuts jobs. <i>Reuters</i></p></div>
+  </div>
+  <div class="region">
+    <h4>East <span>Asia</span></h4>
+    <div class="panel">
+      <svg class="art" viewBox="0 0 226 58" xmlns="http://www.w3.org/2000/svg">
+        <rect width="226" height="58" fill="#efe7da"/>
+        <g stroke="#5d3a17" stroke-width="2.4"><path d="M113 8 v26"/><path d="M84 16 h58"/></g>
+        <g><path d="M84 16 l-10 16 h20 z" fill="#b8860b"/><path d="M142 16 l-10 16 h20 z" fill="#b8860b"/></g>
+        <rect x="98" y="38" width="30" height="5" fill="#5d3a17"/><rect x="106" y="43" width="14" height="7" fill="#5d3a17"/>
+        <g transform="rotate(-24 176 30)"><rect x="158" y="26" width="30" height="7" rx="3" fill="#7a4a21"/><rect x="182" y="18" width="9" height="22" rx="3" fill="#7a4a21"/></g>
+        <rect x="30" y="48" width="166" height="3" fill="#c9b896"/>
+      </svg>
+      <div class="fld">Law</div>
+      <h5>Ex-Guangxi chief gets death with reprieve</h5>
+      <p>Lan Tianli took $88m in bribes over 17 years, court finds. <i>Reuters/Xinhua</i></p>
+    </div>
+    <div class="story"><div class="fld">Markets</div><h5>How China's 'national team' steadies stocks</h5><p>State-backed funds led by Central Huijin underpin the rally. <i>Reuters</i></p></div>
+  </div>
+  <div class="region">
+    <h4><span>Oceania</span></h4>
+    <div class="panel">
+      <svg class="art" viewBox="0 0 226 58" xmlns="http://www.w3.org/2000/svg">
+        <rect width="226" height="58" fill="#eef0ea"/>
+        <rect x="14" y="16" width="118" height="16" fill="#2e6da4"/>
+        <rect x="132" y="16" width="80" height="16" fill="#c9c2b2"/>
+        <rect x="14" y="16" width="198" height="16" fill="none" stroke="#191713"/>
+        <line x1="113" y1="10" x2="113" y2="38" stroke="#a4161a" stroke-width="2.4"/>
+        <text x="14" y="50" font-family="Georgia" font-size="11" fill="#191713">Coalition 65 · majority needs 66 · total 130</text>
+      </svg>
+      <div class="fld">Politics</div>
+      <h5>NZ coalition falls one seat short in final count</h5>
+      <p>Luxon needs Opportunity Party's 7 seats. <i>Reuters</i></p>
+    </div>
+    <div class="story"><div class="fld">Energy</div><h5>Australia passes gas reservation law</h5><p>Exporters must hold back up to 20% for home use from 2028. <i>Reuters</i></p></div>
+    <div class="story"><div class="fld">Weather</div><h5>Storms deluge Australia's east coast</h5><p>Flooded roads cap a record-wet El Niño spring. <i>Guardian</i></p></div>
+  </div>
+  <div class="region">
+    <h4>Science, Space <span>&amp; Tech</span></h4>
+    <div class="panel">
+      <svg class="art" viewBox="0 0 226 58" xmlns="http://www.w3.org/2000/svg">
+        <rect width="226" height="58" fill="#141c2c"/>
+        <g fill="#ffffff"><circle cx="24" cy="12" r="1.4"/><circle cx="70" cy="8" r="1.1"/><circle cx="150" cy="10" r="1.3"/><circle cx="205" cy="16" r="1.1"/><circle cx="44" cy="26" r="1"/><circle cx="196" cy="34" r="1.2"/></g>
+        <ellipse cx="113" cy="30" rx="86" ry="20" fill="none" stroke="#7fb2dd" stroke-width="1.4" stroke-dasharray="4 3"/>
+        <g transform="rotate(-18 113 28)"><rect x="100" y="22" width="26" height="12" fill="#c9c2b2"/><rect x="78" y="20" width="20" height="16" fill="#2e6da4"/><rect x="128" y="20" width="20" height="16" fill="#2e6da4"/></g>
+        <circle cx="60" cy="46" r="2" fill="#f4c542"/><circle cx="168" cy="14" r="2" fill="#f4c542"/>
+        <text x="12" y="54" font-family="Georgia" font-size="10" fill="#bcd6e8">1,000,000 satellites authorised</text>
+      </svg>
+      <div class="fld">Space</div>
+      <h5>SpaceX million-satellite plan worries scientists</h5>
+      <p>Junk, emissions and the night sky at stake. <i>Reuters</i></p>
+    </div>
+    <div class="story"><div class="fld">Technology</div><h5>OpenAI countersues Apple</h5><p>Claims trade-secret theft and blocked suppliers. <i>Reuters</i></p></div>
+  </div>
+</div>
+<!-- FOOTER -->
+<div class="foot">
+  <div><b>The Friday Globe</b> · Friday 27 November 2026 · Compiled from Reuters, AP, AFP, BBC, The Guardian and UN agency reports published that day. Every story on this page was first reported on 27 November 2026.</div>
+  <div style="white-space:nowrap"><b>40 stories</b> · 11 regions · 20 fields</div>
+</div>
+</body>
+</html>
